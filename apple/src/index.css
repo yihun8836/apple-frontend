@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.footer p {
+  color: #afacac;
+}
+.imgwraper {
+  width: 50%;
+  height: 400px;
+}
+.learn {
+  text-decoration: none;
+  font-weight: bolder;
+}
+.section-one {
+  color: #fafafa;
+}
+header {
+  font-size: 12px;
+}
+.product-img {
+  height: 180px;
+  width: 100%;
+  object-fit: contain;   
+  background-color: #f8f9fa; /* optional: nice background */
+}
+
+.card {
+  height: 100%;
+}
